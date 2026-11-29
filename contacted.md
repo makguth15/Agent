@@ -169,3 +169,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-11-28 | Stefan Wyman | Director of Sports Marketing, Road Racing | SRAM |
 | 2026-11-28 | Derek Miller | VP of Communications | Lifeway Foods |
 | 2026-11-28 | Tom Schuler | Managing Member / Co-Founder | Chicago Grit |
+| 2026-11-29 | Kimberly Stein | Senior Principal Scientist | Gatorade Sports Science Institute |
+| 2026-11-29 | James Wade | Chief Marketing Officer | Quaker Foods / PepsiCo |
+| 2026-11-29 | Olivier Ropars | Divisional Vice President, Lingo | Abbott |
+| 2026-11-29 | Erin Wall | Director of Product Marketing | Lyra Health |
+| 2026-11-29 | Nicole Byers | VP, Membership | Bay Club |
