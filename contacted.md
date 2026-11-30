@@ -174,3 +174,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-11-29 | Olivier Ropars | Divisional Vice President, Lingo | Abbott |
 | 2026-11-29 | Erin Wall | Director of Product Marketing | Lyra Health |
 | 2026-11-29 | Nicole Byers | VP, Membership | Bay Club |
+| 2026-11-30 | Jon Cowan | Exec. Director, Gov't Relations & Community Partnerships | El Camino Health |
+| 2026-11-30 | Mitch Menaged | Founder & Director | National Fitness Campaign |
+| 2026-11-30 | Dan Wille | Chief Product Officer | Life Fitness / Hammer Strength |
+| 2026-11-30 | Brian Hansen | Co-Owner, Director of Growth & Marketing | TFI (The FIT Institute) |
+| 2026-11-30 | Jeana Anderson Cohen | Founder & CEO | aSweatLife |
