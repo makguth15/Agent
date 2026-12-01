@@ -179,3 +179,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-11-30 | Dan Wille | Chief Product Officer | Life Fitness / Hammer Strength |
 | 2026-11-30 | Brian Hansen | Co-Owner, Director of Growth & Marketing | TFI (The FIT Institute) |
 | 2026-11-30 | Jeana Anderson Cohen | Founder & CEO | aSweatLife |
+| 2026-12-01 | Kara Egan | Co-Founder & CEO | Teal Health |
+| 2026-12-01 | Jonathan Kolstad | Co-Founder & CEO | Knit Health |
+| 2026-12-01 | Ben Schornack | Executive Director | Laureus Sport for Good USA |
+| 2026-12-01 | Amy Mummery | City Director, Sport for Good Chicago | Laureus USA |
+| 2026-12-01 | Maurice Fears, Sr. | Executive Director | Off The Street Club |
