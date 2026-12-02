@@ -184,3 +184,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-01 | Ben Schornack | Executive Director | Laureus Sport for Good USA |
 | 2026-12-01 | Amy Mummery | City Director, Sport for Good Chicago | Laureus USA |
 | 2026-12-01 | Maurice Fears, Sr. | Executive Director | Off The Street Club |
+| 2026-12-02 | J.T. Service | Founder & Managing Partner | Run Local |
+| 2026-12-02 | David Monico | Director of Marketing | Run Local |
+| 2026-12-02 | Colin Schmidt | Founder & Executive Director | America SCORES Bay Area |
+| 2026-12-02 | Jill Siegel | Executive Director | USTA Chicago |
+| 2026-12-02 | Steven Schwartz | CEO | Midtown Athletic Clubs |
