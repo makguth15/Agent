@@ -189,3 +189,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-02 | Colin Schmidt | Founder & Executive Director | America SCORES Bay Area |
 | 2026-12-02 | Jill Siegel | Executive Director | USTA Chicago |
 | 2026-12-02 | Steven Schwartz | CEO | Midtown Athletic Clubs |
+| 2026-12-03 | Maria Valdehueza | SVP, Ticketing and Events | Golden State Valkyries |
+| 2026-12-03 | Jed Mettee | EVP, Marketing and Communications | San Jose Earthquakes |
+| 2026-12-03 | Tate Kuerbis | Senior Director of Footwear Design | Wilson Sporting Goods |
+| 2026-12-03 | Kevin L. Davis | Senior Director of Marketing & Brand Strategy | Erie Family Health Centers |
+| 2026-12-03 | Aaron Baar | Communications Leader | The Chicago Lighthouse |
