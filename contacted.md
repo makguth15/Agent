@@ -194,3 +194,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-03 | Tate Kuerbis | Senior Director of Footwear Design | Wilson Sporting Goods |
 | 2026-12-03 | Kevin L. Davis | Senior Director of Marketing & Brand Strategy | Erie Family Health Centers |
 | 2026-12-03 | Aaron Baar | Communications Leader | The Chicago Lighthouse |
+| 2026-12-04 | Gervis Cash | VP of Marketing | Oakland Ballers |
+| 2026-12-04 | Jason Hobar | Sr. Assoc. AD & Chief Marketing Officer | Cal Athletics |
+| 2026-12-04 | Jonathan Okanes | Assoc. AD, Strategic Communications | Cal Athletics |
+| 2026-12-04 | Christopher Schoen | Assoc. AD, Revenue Generation & Marketing Strategy | Northwestern Athletics |
+| 2026-12-04 | Alex Seyferth | (title unconfirmed) | Chicago Cubs |
