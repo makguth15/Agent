@@ -199,3 +199,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-04 | Jonathan Okanes | Assoc. AD, Strategic Communications | Cal Athletics |
 | 2026-12-04 | Christopher Schoen | Assoc. AD, Revenue Generation & Marketing Strategy | Northwestern Athletics |
 | 2026-12-04 | Alex Seyferth | (title unconfirmed) | Chicago Cubs |
+| 2026-12-05 | Ally Whitson | Director, Marketing | Bay Area Host Committee |
+| 2026-12-05 | Courtney Ksiazek | Director, Partnerships & Client Services | Bay Area Host Committee |
+| 2026-12-05 | Kara Bachman | Executive Director | Chicago Sports Commission |
+| 2026-12-05 | Tania Haladner | Chief Marketing Officer | Chicago Sky |
+| 2026-12-05 | Anne Black | Senior Director, Events and Operations | Chicago Sports Commission |
