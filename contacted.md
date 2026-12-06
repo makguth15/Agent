@@ -204,3 +204,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-05 | Kara Bachman | Executive Director | Chicago Sports Commission |
 | 2026-12-05 | Tania Haladner | Chief Marketing Officer | Chicago Sky |
 | 2026-12-05 | Anne Black | Senior Director, Events and Operations | Chicago Sports Commission |
+| 2026-12-06 | Derek Daniels | Director, Adaptive Sports & Fitness | Shirley Ryan AbilityLab |
+| 2026-12-06 | Bailey Colón | Community Marketing Manager | Chicago Sky |
+| 2026-12-06 | Daniel Ferreira | Adaptive Sport Program & Event Facilitator | Chicago Park District |
+| 2026-12-06 | Heather Vaughan | VP, Marketing | San Jose Sharks |
+| 2026-12-06 | Doug Bentz | SVP & Chief Marketing Officer | San Jose Sharks |
