@@ -209,3 +209,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-06 | Daniel Ferreira | Adaptive Sport Program & Event Facilitator | Chicago Park District |
 | 2026-12-06 | Heather Vaughan | VP, Marketing | San Jose Sharks |
 | 2026-12-06 | Doug Bentz | SVP & Chief Marketing Officer | San Jose Sharks |
+| 2026-12-07 | Matt Salazar | Chief Product Officer | Strava |
+| 2026-12-07 | Yotam Israeli | Founder | LuxFit |
+| 2026-12-07 | Lindsay Grass | Co-Founder | Faces of Fitness Chicago |
+| 2026-12-07 | Olivia Santelli | Founder | Rise Pilates Club |
+| 2026-12-07 | Jordan Shackelford | Partner | Shred415 Northshore |
