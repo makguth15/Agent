@@ -214,3 +214,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-07 | Lindsay Grass | Co-Founder | Faces of Fitness Chicago |
 | 2026-12-07 | Olivia Santelli | Founder | Rise Pilates Club |
 | 2026-12-07 | Jordan Shackelford | Partner | Shred415 Northshore |
+| 2026-12-08 | Lisa Taggart | Co-Owner | Fleet Feet Menlo Park |
+| 2026-12-08 | Jim Gothers | Co-Owner | Fleet Feet Menlo Park |
+| 2026-12-08 | Molly Zaker | Marketing Manager | Fleet Feet Chicago |
+| 2026-12-08 | Christopher Ott | Training Program Manager | Fleet Feet Chicago |
+| 2026-12-08 | Kirsten Pond | Owner | Dick Pond Athletics |
