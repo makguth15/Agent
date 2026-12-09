@@ -219,3 +219,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-08 | Molly Zaker | Marketing Manager | Fleet Feet Chicago |
 | 2026-12-08 | Christopher Ott | Training Program Manager | Fleet Feet Chicago |
 | 2026-12-08 | Kirsten Pond | Owner | Dick Pond Athletics |
+| 2026-12-09 | Haley Oosterhouse, MD | Co-Director, Women's Sports Medicine Center | UCSF |
+| 2026-12-09 | Aenor Sawyer, MD | Executive Director, Innovation & Entrepreneurship | UCSF |
+| 2026-12-09 | Kristen Murtos | Chief Innovation & Transformation Officer | Endeavor Health |
+| 2026-12-09 | Michael Chin, DPM | Medical Director | The Running Institute |
+| 2026-12-09 | Cynthia LaBella, MD | Medical Director, Institute for Sports Medicine | Lurie Children's |
