@@ -224,3 +224,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-09 | Kristen Murtos | Chief Innovation & Transformation Officer | Endeavor Health |
 | 2026-12-09 | Michael Chin, DPM | Medical Director | The Running Institute |
 | 2026-12-09 | Cynthia LaBella, MD | Medical Director, Institute for Sports Medicine | Lurie Children's |
+| 2026-12-10 | Tomer Schwartz | Chief Product Officer | Assort Health |
+| 2026-12-10 | Sam Kavusi | Chief Digital Health & AI Officer | Medicines360 |
+| 2026-12-10 | Jennifer Goldsack | SVP, Center for Digital Health and AI | American Medical Association |
+| 2026-12-10 | Shannon Curtis | Sr. Director, Digital Health Policy | American Medical Association |
+| 2026-12-10 | Kaitlyn Carpenter | Sr. Product Marketing Director | Wellhub |
