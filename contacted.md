@@ -229,3 +229,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-10 | Jennifer Goldsack | SVP, Center for Digital Health and AI | American Medical Association |
 | 2026-12-10 | Shannon Curtis | Sr. Director, Digital Health Policy | American Medical Association |
 | 2026-12-10 | Kaitlyn Carpenter | Sr. Product Marketing Director | Wellhub |
+| 2026-12-11 | Brian Bouma | Incoming CEO | 24 Hour Fitness |
+| 2026-12-11 | Chris Schmidt | SVP, Club Operations | 24 Hour Fitness |
+| 2026-12-11 | Megan Gemas | VP, Advertising | XSport Fitness |
+| 2026-12-11 | Tiffany Hock | Director of Marketing | Lakeshore Sport & Fitness |
+| 2026-12-11 | Jarrett Brown | General Manager, Illinois Center | Lakeshore Sport & Fitness |
