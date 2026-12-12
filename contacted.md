@@ -234,3 +234,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-11 | Megan Gemas | VP, Advertising | XSport Fitness |
 | 2026-12-11 | Tiffany Hock | Director of Marketing | Lakeshore Sport & Fitness |
 | 2026-12-11 | Jarrett Brown | General Manager, Illinois Center | Lakeshore Sport & Fitness |
+| 2026-12-12 | Miranda Nover | Co-Founder | Fort |
+| 2026-12-12 | Gareth Martins | Senior Manager, Marketing | HydraPak |
+| 2026-12-12 | Colleen Werner | Founder & CEO | lulafit |
+| 2026-12-12 | David Blitz | Founder & CEO | Studio Three |
+| 2026-12-12 | Katie Lilly | Co-Founder | BÜNDA Fitness |
