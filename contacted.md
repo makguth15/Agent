@@ -239,3 +239,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-12 | Colleen Werner | Founder & CEO | lulafit |
 | 2026-12-12 | David Blitz | Founder & CEO | Studio Three |
 | 2026-12-12 | Katie Lilly | Co-Founder | BÜNDA Fitness |
+| 2026-12-13 | Melissa Waters | Chief Marketing Officer | Midi Health |
+| 2026-12-13 | Jill Herzig | Co-Founder & Head of Brand Innovation | Midi Health |
+| 2026-12-13 | Zach Edmonson | Director of Events & Races | Chicago Area Runners Association |
+| 2026-12-13 | Brittney Burmester | Manager, Communications/Marketing & Membership | Chicago Area Runners Association |
+| 2026-12-13 | Michelle McBride | Founder & CEO | GoodSport Nutrition |
