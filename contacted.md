@@ -244,3 +244,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-13 | Zach Edmonson | Director of Events & Races | Chicago Area Runners Association |
 | 2026-12-13 | Brittney Burmester | Manager, Communications/Marketing & Membership | Chicago Area Runners Association |
 | 2026-12-13 | Michelle McBride | Founder & CEO | GoodSport Nutrition |
+| 2026-12-14 | Stefanie Bruggeman | Senior Vice President, SF Peninsula/Silicon Valley Region | Special Olympics Northern California |
+| 2026-12-14 | Paul Schneider | Co-Founder & CTO | Fort |
+| 2026-12-14 | Phyllis Blanchard | VP of Partnerships | Motiv Sports (Bay to Breakers) |
+| 2026-12-14 | Dominique Sabbs | Senior Manager of Community Development | Chicago Area Runners Association |
+| 2026-12-14 | Gareth Breunlin | Vice President, Marketing & Advertising | Chicago White Sox |
