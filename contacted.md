@@ -249,3 +249,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-14 | Phyllis Blanchard | VP of Partnerships | Motiv Sports (Bay to Breakers) |
 | 2026-12-14 | Dominique Sabbs | Senior Manager of Community Development | Chicago Area Runners Association |
 | 2026-12-14 | Gareth Breunlin | Vice President, Marketing & Advertising | Chicago White Sox |
+| 2026-12-15 | Matt Bell | Executive Director | Sunflower Hill |
+| 2026-12-15 | Jeff Ruthenberg | Vice President of Sports | Special Olympics Northern California |
+| 2026-12-15 | Mike Nishi | General Manager | Bank of America Chicago Marathon |
+| 2026-12-15 | Chris Miller | Global Brand Strategy and Innovation | Abbott |
+| 2026-12-15 | Sara Arnold | Vice President of Partnerships | Chicago Stars FC |
