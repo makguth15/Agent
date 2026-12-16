@@ -254,3 +254,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-15 | Mike Nishi | General Manager | Bank of America Chicago Marathon |
 | 2026-12-15 | Chris Miller | Global Brand Strategy and Innovation | Abbott |
 | 2026-12-15 | Sara Arnold | Vice President of Partnerships | Chicago Stars FC |
+| 2026-12-16 | Fatima Rodriguez, MD | Associate Director | Stanford Center for Digital Health |
+| 2026-12-16 | Wei-Li Shao | President (CEO from Jan 2027) | Omada Health |
+| 2026-12-16 | Helen Margellos-Anast | President | Sinai Urban Health Institute |
+| 2026-12-16 | Noelle Schmitt | Director, Community & Government Relations | Chicago Stars FC |
+| 2026-12-16 | Evan DeBock | Charity & Sponsorship Development | Chicago Area Runners Association |
