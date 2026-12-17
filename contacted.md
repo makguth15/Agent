@@ -259,3 +259,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-16 | Helen Margellos-Anast | President | Sinai Urban Health Institute |
 | 2026-12-16 | Noelle Schmitt | Director, Community & Government Relations | Chicago Stars FC |
 | 2026-12-16 | Evan DeBock | Charity & Sponsorship Development | Chicago Area Runners Association |
+| 2026-12-17 | Amanda Eicher | Executive Director | Ability Now Bay Area |
+| 2026-12-17 | Darren Centi | Director of Events | San Jose Sports Authority |
+| 2026-12-17 | Saida Rodriguez-Guerrero | Director, Fan Development & Brand Marketing | Chicago Bears |
+| 2026-12-17 | Lyndsey Stroope | Director, Brand & Communications | Chicago Blackhawks |
+| 2026-12-17 | Noah Cruickshank | VP, Marketing, Communications & Guest Services | Chicago Children's Museum |
