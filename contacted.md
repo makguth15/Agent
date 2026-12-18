@@ -264,3 +264,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-17 | Saida Rodriguez-Guerrero | Director, Fan Development & Brand Marketing | Chicago Bears |
 | 2026-12-17 | Lyndsey Stroope | Director, Brand & Communications | Chicago Blackhawks |
 | 2026-12-17 | Noah Cruickshank | VP, Marketing, Communications & Guest Services | Chicago Children's Museum |
+| 2026-12-18 | Ann-Marie Yap | Executive Director, Technology and Digital Solutions | Stanford Health Care |
+| 2026-12-18 | Ashley Hughes | Co-Founder | Town Strides |
+| 2026-12-18 | Patrick Healy | Director, Innovation, Technology & Transformation | Rush University System for Health |
+| 2026-12-18 | Brian Howe | Director, Events & Experiences | Chicago Blackhawks |
+| 2026-12-18 | Ryan Dearon | Manager of Program Initiatives | After School Matters |
