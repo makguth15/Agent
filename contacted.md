@@ -269,3 +269,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-18 | Patrick Healy | Director, Innovation, Technology & Transformation | Rush University System for Health |
 | 2026-12-18 | Brian Howe | Director, Events & Experiences | Chicago Blackhawks |
 | 2026-12-18 | Ryan Dearon | Manager of Program Initiatives | After School Matters |
+| 2026-12-19 | Brooke Donberg | Director, Partnerships & Activation | CLIF (Clif Bar & Company) |
+| 2026-12-19 | Dana Weintraub, MD | CEO | Bay Area Women's Sports Initiative |
+| 2026-12-19 | Anuj Bhasin | Chief Brand Officer | Gatorade |
+| 2026-12-19 | Crystal Lein | Senior Manager of Programs | Chicago Run |
+| 2026-12-19 | Lee Twarling | SVP, Fan/Guest Experience & Stadium Operations | Chicago Bears |
