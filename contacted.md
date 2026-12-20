@@ -274,3 +274,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-19 | Anuj Bhasin | Chief Brand Officer | Gatorade |
 | 2026-12-19 | Crystal Lein | Senior Manager of Programs | Chicago Run |
 | 2026-12-19 | Lee Twarling | SVP, Fan/Guest Experience & Stadium Operations | Chicago Bears |
+| 2026-12-20 | Chris Waugh | VP & Chief Design and Innovation Officer | Sutter Health |
+| 2026-12-20 | Bryan Neider | CEO | AbilityPath |
+| 2026-12-20 | Maya Bowie | SVP, Marketing | Walgreens |
+| 2026-12-20 | Alex Goodfellow | Executive Director | Chicago Voyagers |
+| 2026-12-20 | Ron Anderson | District Executive Director | YMCA of Metropolitan Chicago |
