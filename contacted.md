@@ -279,3 +279,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-20 | Maya Bowie | SVP, Marketing | Walgreens |
 | 2026-12-20 | Alex Goodfellow | Executive Director | Chicago Voyagers |
 | 2026-12-20 | Ron Anderson | District Executive Director | YMCA of Metropolitan Chicago |
+| 2026-12-21 | Daniel Yang, MD | VP, AI and Emerging Technologies | Kaiser Permanente |
+| 2026-12-21 | Brian Calegari | Operating Partner, Bay Area | Crunch Fitness |
+| 2026-12-21 | Joe Cicero | Founder | The Yard Strength Training |
+| 2026-12-21 | Jake Silverman | Director of Athletics and Recreation | University of Chicago |
+| 2026-12-21 | Keri Serota | Co-Founder & Executive Director | Dare2tri |
