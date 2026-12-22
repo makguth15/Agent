@@ -284,3 +284,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-21 | Joe Cicero | Founder | The Yard Strength Training |
 | 2026-12-21 | Jake Silverman | Director of Athletics and Recreation | University of Chicago |
 | 2026-12-21 | Keri Serota | Co-Founder & Executive Director | Dare2tri |
+| 2026-12-22 | Stephanie Wong, MD | Co-Director, Women's Sports Medicine Center | UCSF |
+| 2026-12-22 | Jessica de Leon | Executive Director | Running for a Better Oakland |
+| 2026-12-22 | Rohini Pandita | VP, Brand Marketing | fairlife |
+| 2026-12-22 | Amy Taylor | Executive Director | Special Children's Charities |
+| 2026-12-22 | Josh Denny, MD | SVP, AI & Precision Medicine and Chief Data Officer | UChicago Medicine |
