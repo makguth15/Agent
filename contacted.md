@@ -289,3 +289,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-22 | Rohini Pandita | VP, Brand Marketing | fairlife |
 | 2026-12-22 | Amy Taylor | Executive Director | Special Children's Charities |
 | 2026-12-22 | Josh Denny, MD | SVP, AI & Precision Medicine and Chief Data Officer | UChicago Medicine |
+| 2026-12-23 | Yael Berman | CEO | Big Health |
+| 2026-12-23 | Catherine Muriel | Executive Director | Girls on the Run of the Bay Area |
+| 2026-12-23 | Janet Miller | Founder, Executive Director & President | Project Awareness and Special Sports (PAASS) |
+| 2026-12-23 | Kathleen Weber, MD | Director of Women's Sports Medicine | Rush University Medical Center |
+| 2026-12-23 | Jill Eid | Executive Director | Girls on the Run Chicago |
