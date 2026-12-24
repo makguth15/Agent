@@ -294,3 +294,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-23 | Janet Miller | Founder, Executive Director & President | Project Awareness and Special Sports (PAASS) |
 | 2026-12-23 | Kathleen Weber, MD | Director of Women's Sports Medicine | Rush University Medical Center |
 | 2026-12-23 | Jill Eid | Executive Director | Girls on the Run Chicago |
+| 2026-12-24 | Tanya Threewitt, MD | Chief Operating Officer & SVP | John Muir Medical Group |
+| 2026-12-24 | Anthony Luke, MD | Director, Human Performance Center | UCSF |
+| 2026-12-24 | Mary Mulcahey, MD | Division Director of Sports Medicine | Loyola Medicine |
+| 2026-12-24 | Loryn Huff | National Program Director | Midtown Athletic Clubs |
+| 2026-12-24 | Juli Cannon | Director of Programs | Chicago Run |
