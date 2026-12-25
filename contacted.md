@@ -299,3 +299,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-24 | Mary Mulcahey, MD | Division Director of Sports Medicine | Loyola Medicine |
 | 2026-12-24 | Loryn Huff | National Program Director | Midtown Athletic Clubs |
 | 2026-12-24 | Juli Cannon | Director of Programs | Chicago Run |
+| 2026-12-25 | Molly Bloom | Program Manager | BORP Adaptive Sports and Recreation |
+| 2026-12-25 | Kevin Kelley | Founder & Executive Director | Oakland Lacrosse Club |
+| 2026-12-25 | Christine O'Reilly | SVP Community Relations & Executive Director | Chicago White Sox Charities |
+| 2026-12-25 | Ryan Baker | CEO | First Tee – Greater Chicago |
+| 2026-12-25 | Aleksandra Gebska | Manager of Adaptive Fitness Programs | Shirley Ryan AbilityLab |
