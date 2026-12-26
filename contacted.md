@@ -304,3 +304,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-25 | Christine O'Reilly | SVP Community Relations & Executive Director | Chicago White Sox Charities |
 | 2026-12-25 | Ryan Baker | CEO | First Tee – Greater Chicago |
 | 2026-12-25 | Aleksandra Gebska | Manager of Adaptive Fitness Programs | Shirley Ryan AbilityLab |
+| 2026-12-26 | Justin Prettyman | EVP Philanthropy & Executive Director | 49ers Foundation |
+| 2026-12-26 | Jamie Bruning-Miles | President & CEO | YMCA of Greater San Francisco |
+| 2026-12-26 | Elizabeth Markle | Co-Founder & Executive Director | Open Source Wellness |
+| 2026-12-26 | Eric Kacker | VP Brand Marketing | fairlife |
+| 2026-12-26 | Brian Cole, MD | Acting Chair of Orthopaedics | Rush University Medical Center |
