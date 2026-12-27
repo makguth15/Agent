@@ -309,3 +309,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-26 | Elizabeth Markle | Co-Founder & Executive Director | Open Source Wellness |
 | 2026-12-26 | Eric Kacker | VP Brand Marketing | fairlife |
 | 2026-12-26 | Brian Cole, MD | Acting Chair of Orthopaedics | Rush University Medical Center |
+| 2026-12-27 | Brenden Mallette | Chief Revenue Officer | Bay FC |
+| 2026-12-27 | Erin Clark | Chief Operating Officer | YMCA of Greater San Francisco |
+| 2026-12-27 | Ankur Verma, DO | Sports Medicine Fellowship Director | UI Health / UIC |
+| 2026-12-27 | Jill Sylvester | Chief Operating Officer | First Tee – Greater Chicago |
+| 2026-12-27 | Holly Benjamin, MD | Director, Primary Care Sports Medicine | UChicago Medicine |
