@@ -314,3 +314,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-27 | Ankur Verma, DO | Sports Medicine Fellowship Director | UI Health / UIC |
 | 2026-12-27 | Jill Sylvester | Chief Operating Officer | First Tee – Greater Chicago |
 | 2026-12-27 | Holly Benjamin, MD | Director, Primary Care Sports Medicine | UChicago Medicine |
+| 2026-12-28 | Justin Liu | Co-Founder & CEO | Charta Health |
+| 2026-12-28 | Yusef Iskandar | Co-Founder | Roger Healthcare |
+| 2026-12-28 | Ben Emmert-Aronson | Co-Founder & Director of Operations | Open Source Wellness |
+| 2026-12-28 | Roohi Jeelani, MD | Co-Founder & CEO | ONTO Health |
+| 2026-12-28 | Andy Hamilton | Co-Founder | When |
