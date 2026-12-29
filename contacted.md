@@ -319,3 +319,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-28 | Ben Emmert-Aronson | Co-Founder & Director of Operations | Open Source Wellness |
 | 2026-12-28 | Roohi Jeelani, MD | Co-Founder & CEO | ONTO Health |
 | 2026-12-28 | Andy Hamilton | Co-Founder | When |
+| 2026-12-29 | Matin Tamizi | Founder & CEO | Imperfect |
+| 2026-12-29 | Kevin Brown | Executive Director | Sharks Foundation |
+| 2026-12-29 | Steve Xu | Co-Founder & CEO | Sibel Health |
+| 2026-12-29 | Danish Qureshi | Founder & CEO | Zarminali Pediatrics |
+| 2026-12-29 | Dan Tun | Co-Founder & Program Director | Dare2tri |
