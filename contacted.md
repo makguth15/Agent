@@ -324,3 +324,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-29 | Steve Xu | Co-Founder & CEO | Sibel Health |
 | 2026-12-29 | Danish Qureshi | Founder & CEO | Zarminali Pediatrics |
 | 2026-12-29 | Dan Tun | Co-Founder & Program Director | Dare2tri |
+| 2026-12-30 | Olenka Villarreal | Founder & CEO | Magical Bridge Foundation |
+| 2026-12-30 | Kirsten Saenz Tobey | Executive Director | Bay Area Ridge Trail Council |
+| 2026-12-30 | Andrew Chang | VP & Chief Marketing Officer | UChicago Medicine |
+| 2026-12-30 | Matthew Abitbol | Founder & Owner | Commonwealth Running Company |
+| 2026-12-30 | Gretchen Dennis | Director of Recreation & Camp | Keshet |
