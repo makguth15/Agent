@@ -329,3 +329,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-30 | Andrew Chang | VP & Chief Marketing Officer | UChicago Medicine |
 | 2026-12-30 | Matthew Abitbol | Founder & Owner | Commonwealth Running Company |
 | 2026-12-30 | Gretchen Dennis | Director of Recreation & Camp | Keshet |
+| 2026-12-31 | Yeshayah Goldfarb | Team President | Oakland Ballers |
+| 2026-12-31 | John Ring | Executive Director | The Olympic Club Foundation |
+| 2026-12-31 | Kary McIlwain | SVP & Chief Marketing and Communications Officer | Lurie Children's Hospital |
+| 2026-12-31 | Trish Zuro | President | Chicago Dogs |
+| 2026-12-31 | Lisa Rometty | CEO | Zerigo Health |
