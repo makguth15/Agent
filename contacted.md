@@ -334,3 +334,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2026-12-31 | Kary McIlwain | SVP & Chief Marketing and Communications Officer | Lurie Children's Hospital |
 | 2026-12-31 | Trish Zuro | President | Chicago Dogs |
 | 2026-12-31 | Lisa Rometty | CEO | Zerigo Health |
+| 2027-01-01 | Chip Rich | Chief Innovation Officer | YMCA of Greater San Francisco |
+| 2027-01-01 | Yunus Ansari | Co-founder & COO | Roger Healthcare |
+| 2027-01-01 | Taieb Bennani | Co-founder | Vera Health |
+| 2027-01-01 | Cheri Blauwet, MD | SVP & Chief Clinical Officer | Shirley Ryan AbilityLab |
+| 2027-01-01 | Laura Wilhelm | Executive Director | Disability:IN Chicagoland |
