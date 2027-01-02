@@ -339,3 +339,8 @@ Don't suggest these people again. Add a "Reached out" note after a row if you co
 | 2027-01-01 | Taieb Bennani | Co-founder | Vera Health |
 | 2027-01-01 | Cheri Blauwet, MD | SVP & Chief Clinical Officer | Shirley Ryan AbilityLab |
 | 2027-01-01 | Laura Wilhelm | Executive Director | Disability:IN Chicagoland |
+| 2027-01-02 | Shawn Tsao | Founder | Snapp |
+| 2027-01-02 | Sean Cogan | President & CEO | Tesa Medical |
+| 2027-01-02 | Sulabh Agarwal | CEO | KeyCare |
+| 2027-01-02 | Lyle Berkowitz, MD | Founder & Executive Chairman | KeyCare |
+| 2027-01-02 | Shai Basys | CEO & Co-founder | CareLumi |
